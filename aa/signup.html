@@ -1,0 +1,51 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <script src="script.js"></script>
+    </head>
+    <body>
+        <form onsubmit="return validateForm()">
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname"></input>
+            <span id="fullnameerror"></span><br>
+
+            <label for="birthday">Birthday:</label>
+            <input type="date" id="birthday"></input>
+            <span id="bdayerror"></span><br>
+
+            <input type="radio" id="Male" name="sex" value="HTML"></input>
+            <label for="Male">Male</label><br></br>
+            <input type="radio" id="Female" name="sex" value="CSS"></input>
+            <label for="Female">Female</label><br></br>
+            <input type="radio" id="Rather_not_say" name="sex" value="JavaScript"></input>
+            <label for="Rather_not_say">Rather not say</label><br>
+            <span id="sexerror"></span><br>
+
+            <label for="email">Enter your email:</label>
+            <input type="email" id="email"></input><br>
+            <span id="emailerror"></span><br>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username"></input><br>
+            <span id="unameerror"></span><br>
+
+            <label for="pass">Password:</label>
+            <input type="password" id="pass"></input><br>
+            <span id="passworderror"></span><br>
+
+            <label for="conpass">Confirm password:</label>
+            <input type="password" id="conpass"></input><br>
+            <span id="conpasserror"></span><br>
+
+            <input type="submit" value="Submit">
+
+            <p id="successmsg"></p>
+
+        </form>
+        
+    </body>
+    </html>
